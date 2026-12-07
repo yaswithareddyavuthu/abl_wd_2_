@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+
+<html> 
+<head>     
+<title>Bella Vista Restauran<title>
+
+<style>
+    * {how to preview
+
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #fffaf3;
+        color: #29231f;
+    }
+
+    /* Navigation */
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 22px 8%;
+        background-color: #302019;
+    }
+
+    .logo {
+        color: gold;
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    nav ul {
+        display: flex;
+        list-style: none;
+        gap: 35px;
+    }
+
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-size: 16px;
+    }
+
+    nav ul li a:hover {
+        color: gold;
+    }
+
+    .nav-btn {
+        background-color: goldenrod;
+        padding: 12px 22px;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+    }
+
+    /* Hero Section */
+
+    .hero {
+        height: 550px;
+        background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: white;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+        margin-bottom: 20px;
+    }
+
+    .hero p {
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+
+    .hero a {
+        background-color: goldenrod;
+        color: white;
+        padding: 15px 30px;
+        text-decoration: none;
+        border-radius: 5px;
+    }
+
+    /* About */
+
+    .about {
+        padding: 75px 10%;
+        text-align: center;
+    }
+
+    .about h2 {
+        font-size: 35px;
+        color: #8b4513;
+        margin-bottom: 20px;
+    }
+
+    .about p {
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+    /* Menu */
+
+    .menu {
+        padding: 60px 8%;
+        text-align: center;
+        background-color: #f5eadc;
+    }
+
+    .menu h2 {
+        font-size: 36px;
+        margin-bottom: 40px;
+        color: #6b351d;
+    }
+
+    .food-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .food-card {
+        background-color: white;
+        width: 280px;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+    }
+
+    .food-card:hover {
+        transform: translateY(-10px);
+    }
+
+    .food-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .food-card h3 {
+        margin: 15px;
+        font-size: 22px;
+    }
+
+    .food-card p {
+        color: #777;
+        padding: 0 15px 15px;
+    }
+
+    .price {
+        color: #a0522d;
+        font-weight: bold;
+        padding-bottom: 20px;
+    }
+
+    /* Offer */
+
+    .offer {
+        padding: 65px 20px;
+        text-align: center;
+        background-color: #40271b;
+        color: white;
+    }
+
+    .offer h2 {
+        font-size: 35px;
+        color: gold;
+        margin-bottom: 15px;
+    }
+
+    .offer p {
+        font-size: 18px;
+        margin-bottom: 25px;
+    }
+
+    /* Reservation */
+
+    .reservation {
+        padding: 65px 20px;
+        text-align: center;
+    }
+
+    .reservation h2 {
+        font-size: 35px;
+        margin-bottom: 20px;
+    }
+
+    .reservation a {
+        display: inline-block;
+        background-color: #8b4513;
+        color: white;
+        padding: 15px 30px;
+        text-decoration: none;
+        border-radius: 5px;
+    }
+
+    /* Footer */
+
+    footer {
+        background-color: #302019;
+        color: white;
+        padding: 30px;
+        text-align: center;
+    }
+
+    footer p {
+        margin: 8px;
+    }
+
+    @media (max-width: 700px) {
+        nav {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        nav ul {
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+        }
+    }
+
+</style>
+```
+
+\</head>
+
+\<body>
+
+```
+<nav>
+    <div class="logo">Bella Vista.</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#reservation" class="nav-btn">Book a Table</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Experience Fine Dining</h1>
+    <p>Delicious food, beautiful moments and unforgettable memories.</p>
+    <a href="#menu">Explore Our Menu</a>
+</section>
+
+<section class="about" id="about">
+    <h2>Welcome to Bella Vista</h2>
+    <p>
+        Discover the perfect blend of taste, tradition and elegance.
+        Our chefs prepare every dish with fresh ingredients,
+        passion and creativity. Join us for an unforgettable
+        dining experience.
+    </p>
+</section>
+
+<section class="menu" id="menu">
+    <h2>Our Special Menu</h2>
+
+    <div class="food-container">
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="Pizza">
+            <h3>Italian Pizza</h3>
+            <p>Fresh cheese, vegetables and delicious toppings.</p>
+            <div class="price">₹299</div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" alt="Burger">
+            <h3>Classic Burger</h3>
+            <p>Juicy burger with fresh vegetables and cheese.</p>
+            <div class="price">₹199</div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="Special Pizza">
+            <h3>Special Pizza</h3>
+            <p>Our signature pizza with amazing flavours.</p>
+            <div class="price">₹349</div>
+        </div>
+
+    </div>
+</section>
+
+<section class="offer">
+    <h2>Special Weekend Offer!</h2>
+    <p>Enjoy 20% OFF on your favourite dishes this weekend.</p>
+    <p>Good food. Great prices. Wonderful memories.</p>
+</section>
+
+<section class="reservation" id="reservation">
+    <h2>Reserve Your Table</h2>
+    <p>Make your special moments even more memorable.</p>
+    <br>
+    <a href="mailto:reservation@bellavista.com">Book Your Table</a>
+</section>
+
+<footer id="contact">
+    <h2>Bella Vista Restaurant</h2>
+    <p>Where Every Bite Tells a Story.</p>
+    <p>Contact: +91 98765 43210</p>
+    <p>© 2026 Bella Vista. All Rights Reserved.</p>
+</footer>
+```
+
+\</body> \</html>
